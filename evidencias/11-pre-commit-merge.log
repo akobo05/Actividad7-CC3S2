@@ -1,0 +1,5 @@
+*   26f90e6 (HEAD -> main) Merge branch 'feature-validate'
+|\  
+| * 7bcddcd (feature-validate) Añade línea de validación
+|/  
+* 5e5c5fa Commit inicial con script.sh

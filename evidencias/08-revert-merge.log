@@ -1,0 +1,7 @@
+* 0e6e747 (HEAD -> main) Revert "Merge branch 'add-feature'"
+*   6a40741 Merge branch 'add-feature'
+|\  
+| * 5dd1ef1 (add-feature) Añade feature de logout
+| * 8b83965 Añade feature de login
+|/  
+* a3a3d26 Commit inicial

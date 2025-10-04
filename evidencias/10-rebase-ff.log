@@ -1,0 +1,4 @@
+* 68168fc (HEAD -> main, feature-rebase) Añade SECRET
+* d860c03 Añade API_KEY
+* 7c3bc99 Añade comentario a .env en main
+* 6f378ca Commit inicial

@@ -1,0 +1,6 @@
+* 76be9e1 (HEAD -> main) Squash de feature-3: documentación estándar
+| * cdf2a43 (feature-3) Docs: añade sección de uso básico
+| * 371ea3c Docs: placeholder para instrucciones
+| * 1ec082f Docs: añade sección de instalación
+|/  
+* 3bbab08 Commit inicial: añade DOCS.md
